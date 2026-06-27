@@ -3,13 +3,24 @@
   "version": "1.0.0",
   "main": "1-intro.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon app.js"
   },
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "bootstrap": "^5.3.8",
     "lodash": "^4.17.21"
-  }
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sereena-s/temp_node_tut.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sereena-s/temp_node_tut/issues"
+  },
+  "homepage": "https://github.com/Sereena-s/temp_node_tut#readme",
+  "description": ""
 }
